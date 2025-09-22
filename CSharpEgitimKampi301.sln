@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpEgitimKampi301.EntityLayer", "CSharpEgitimKampi301.EntityLayer\CSharpEgitimKampi301.EntityLayer.csproj", "{FD174BFC-EBEE-4402-B379-4B60B7A3A282}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpEgitimKampi301.DataAccessLayer", "CSharpEgitimKampi301.DataAccessLayer\CSharpEgitimKampi301.DataAccessLayer.csproj", "{A881C8D8-E77C-4B00-BA3B-7AFC484D3E02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpEgitimKampi301.BusinessLayer", "CSharpEgitimKampi301.BusinessLayer\CSharpEgitimKampi301.BusinessLayer.csproj", "{6DC80D5A-B143-4F67-B3C8-BE6C233CEC29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpEgitimKampi301.PresentationLayer", "CSharpEgitimKampi301.PresentationLayer\CSharpEgitimKampi301.PresentationLayer.csproj", "{92C22E56-D82D-4670-8F93-86E09C0AE66F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD174BFC-EBEE-4402-B379-4B60B7A3A282}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD174BFC-EBEE-4402-B379-4B60B7A3A282}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD174BFC-EBEE-4402-B379-4B60B7A3A282}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD174BFC-EBEE-4402-B379-4B60B7A3A282}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A881C8D8-E77C-4B00-BA3B-7AFC484D3E02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A881C8D8-E77C-4B00-BA3B-7AFC484D3E02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A881C8D8-E77C-4B00-BA3B-7AFC484D3E02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A881C8D8-E77C-4B00-BA3B-7AFC484D3E02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6DC80D5A-B143-4F67-B3C8-BE6C233CEC29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DC80D5A-B143-4F67-B3C8-BE6C233CEC29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DC80D5A-B143-4F67-B3C8-BE6C233CEC29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DC80D5A-B143-4F67-B3C8-BE6C233CEC29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92C22E56-D82D-4670-8F93-86E09C0AE66F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92C22E56-D82D-4670-8F93-86E09C0AE66F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92C22E56-D82D-4670-8F93-86E09C0AE66F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92C22E56-D82D-4670-8F93-86E09C0AE66F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A1201BDB-6E16-438B-88FD-0379E06A976B}
+	EndGlobalSection
+EndGlobal
