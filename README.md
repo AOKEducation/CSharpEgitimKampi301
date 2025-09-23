@@ -5,7 +5,7 @@ Bu repoda, Murat Yücedağ’ın akıcı ve güzel anlatımıyla çalıştığı
 
 🌟 Proje Tur bilgileri organizasyonu içerikleri var.
 
-![Uygulama Ekran Görüntüsü (db tabanlı veri okuması)](images/EkranGoruntusu.png)
+![Uygulama Ekran Görüntüsü (db tabanlı veri okuması)](EkranGoruntusu.png)
 
 
 
