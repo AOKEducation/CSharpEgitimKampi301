@@ -6,13 +6,19 @@ using System.Threading.Tasks;
 
 namespace CSharpEgitimKampi301.DataAccessLayer.Abstract
 {
+
+    // Dal uzantısının anlamı : Data Accsess Layer dan gelir.
+    // generic -> hepsini kapsayacak anlamına geliyor
+    // T mutlaka Class olsun diyoruz.
+    // T sırasıyla bütün entity lerimiz olacak
     public interface IGenericDal<T> where T : class
     {
-        void insert(T entity);
+        // Merkeziyetli bir işlem
+        void insert(T entity); // T sırasıyla customer, catagory, product vs. hepsi olacak
         void Update(T entity);
         void delete(int id);
-        List<T> GetAll();
-        T GetById(int id);
+        List<T> GetAll(); // Bütün verileri getirecek olan metod
+        T GetById(int id); 
 
 
     }

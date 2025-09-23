@@ -7,6 +7,7 @@ using System.Threading.Tasks;
 
 namespace CSharpEgitimKampi301.DataAccessLayer.Abstract
 {
+    // Dal uzantısının anlamı : Data Accsess Layer dan gelir.
     public interface ICategoryDal: IGenericDal<Category>
 
     {

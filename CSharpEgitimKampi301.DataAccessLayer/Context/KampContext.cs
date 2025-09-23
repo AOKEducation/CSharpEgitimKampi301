@@ -12,14 +12,14 @@ namespace CSharpEgitimKampi301.DataAccessLayer.Context
     public class KampContext:DbContext
     {
 
-        public DbSet<Category> Categories{ get; set; }
+        public DbSet<Category> Categories{ get; set; }  
+        // Category : C# sınıf , Categories : SQL deki tablo adı
+        // DbSet : bunu bir tablo olduğunu belirtiyor.
+
         public DbSet<Product> Products { get; set; }
         public DbSet<Order> Orders { get; set; }
         public DbSet<Customer> Customers { get; set; }
-
-        public DbSet<Admin> Admis { get; set; }
-
-
+        public DbSet<Admin> Admins { get; set; }
 
 
     }

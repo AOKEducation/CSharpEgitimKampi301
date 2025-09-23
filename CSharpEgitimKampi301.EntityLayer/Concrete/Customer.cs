@@ -13,13 +13,8 @@ namespace CSharpEgitimKampi301.EntityLayer.Concrete
         public string CustomerSurName { get; set; }
         public string CustomerDistrict{ get; set; }
         public string CustomerCity { get; set; }
-
-        public List<Order> Orders{ get; set; }
-
+        public List<Order> Orders { get; set; }
         public bool CustomStatus { get; set; }
-
-
-
 
     }
 
