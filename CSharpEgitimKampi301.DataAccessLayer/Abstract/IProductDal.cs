@@ -10,5 +10,7 @@ namespace CSharpEgitimKampi301.DataAccessLayer.Abstract
     // Dal uzantısının anlamı : Data Accsess Layer dan gelir.
     public interface IProductDal:IGenericDal<Product>
     {
+        List<Object> GetProductWithCategory();
+
     }
 }

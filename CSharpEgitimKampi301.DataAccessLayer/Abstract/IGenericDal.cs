@@ -14,9 +14,9 @@ namespace CSharpEgitimKampi301.DataAccessLayer.Abstract
     public interface IGenericDal<T> where T : class
     {
         // Merkeziyetli bir işlem
-        void insert(T entity); // T sırasıyla customer, catagory, product vs. hepsi olacak
+        void Insert(T entity); // T sırasıyla customer, catagory, product vs. hepsi olacak
         void Update(T entity);
-        void delete(int id);
+        void Delete(T entity);
         List<T> GetAll(); // Bütün verileri getirecek olan metod
         T GetById(int id); 
 

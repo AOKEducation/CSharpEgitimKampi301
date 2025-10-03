@@ -5,10 +5,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace CSharpEgitimKampi301.DataAccessLayer.Abstract
+namespace CSharpEgitimKampi301.BusinessLayer.Abstract
 {
-    // Dal uzantısının anlamı : Data Accsess Layer dan gelir.
-    public interface ICustomer:IGenericDal<Customer>
+    public interface ICategoryService:IGenericService<Category>
     {
     }
 }
